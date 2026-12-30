@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="740" viewBox="0 0 540 740" font-family="Tahoma,Arial,sans-serif" font-weight="bold" text-anchor="middle" fill="#12352b" direction="rtl" lang="ar">
+<title>خريطة الملز وخمسة مسارات للزيارة</title>
+<rect width="540" height="740" rx="30" fill="#f6eedc"/>
+<defs>
+ <g id="palm"><path d="M0 0q-4-18 0-37" stroke="#855634" fill="none" stroke-width="5"/><path d="M0-34Q-27-39-23-19Q-14-33 0-34Q-19-55-26-40Q-15-43 0-34Q15-57 24-42Q15-46 0-34Q27-41 22-20Q11-34 0-34" fill="#287557"/></g>
+</defs>
+<text x="270" y="39" font-size="28">الملز وما حوله</text>
+<path d="M15 66Q200 45 370 75L345 210L20 198Z" fill="#ecdcba"/>
+<path d="M48 146V105h12v7h12v-7h12v7h12v-7h12v41Z" fill="#b97845"/><path d="M71 146v-18q7-10 14 0v18" fill="#653c29"/>
+<use href="#palm" x="302" y="147"/><use href="#palm" x="336" y="151"/>
+<text x="197" y="92" font-size="19">أشيقر · يوم مستقل</text>
+<g stroke="#805609" stroke-width="5"><path d="M82 166Q150 115 192 152T308 168" stroke-dasharray="9 9" fill="none"/><circle cx="82" cy="166" r="14" fill="#805609" stroke="white" stroke-width="2"/><text x="82" y="172" font-size="17" fill="white" stroke="none">1</text><circle cx="192" cy="152" r="14" fill="#805609" stroke="white" stroke-width="2"/><text x="192" y="158" font-size="17" fill="white" stroke="none">2</text><circle cx="308" cy="168" r="14" fill="#805609" stroke="white" stroke-width="2"/><text x="308" y="174" font-size="17" fill="white" stroke="none">3</text></g>
+<text x="192" y="193" font-size="16">الميدان · المحلات · النخيل</text>
+<path d="M473 74l-14 43 14-8 14 8Z"/><text x="473" y="143" font-size="18">شمال</text>
+<path d="M345 353Q281 241 206 206" stroke="#805609" fill="none" stroke-width="3" stroke-dasharray="7 8"/>
+<text x="154" y="245" font-size="19">نحو أشيقر</text>
+<rect x="198" y="350" width="322" height="215" rx="60" fill="#d2e5c6"/>
+<text x="287" y="322" font-size="22">الملز</text><text x="437" y="221" font-size="19">حديقة الحيوان</text>
+<text x="94" y="304" font-size="22">المربع</text>
+<path d="M33 376v-30h29v-16h26v46M112 376v-47l56 19v28" fill="#bf8657"/>
+<g stroke="#97432c" stroke-width="5"><path d="M48 397Q92 422 136 396T233 401" stroke-dasharray="9 9" fill="none"/><circle cx="48" cy="397" r="14" fill="#97432c" stroke="white" stroke-width="2"/><text x="48" y="403" font-size="17" fill="white" stroke="none">1</text><circle cx="136" cy="396" r="14" fill="#97432c" stroke="white" stroke-width="2"/><text x="136" y="402" font-size="17" fill="white" stroke="none">2</text><circle cx="233" cy="401" r="14" fill="#97432c" stroke="white" stroke-width="2"/><text x="233" y="407" font-size="17" fill="white" stroke="none">3</text></g>
+<text x="95" y="447" font-size="17">القصر · المتحف</text>
+<text x="310" y="380" font-size="18">منتزه الملك عبدالله</text>
+<g stroke="#733c87" stroke-width="5"><path d="M440 246C516 279 442 341 474 385T456 447" stroke-dasharray="9 9" fill="none"/><circle cx="440" cy="246" r="14" fill="#733c87" stroke="white" stroke-width="2"/><text x="440" y="252" font-size="17" fill="white" stroke="none">1</text><circle cx="474" cy="385" r="14" fill="#733c87" stroke="white" stroke-width="2"/><text x="474" y="391" font-size="17" fill="white" stroke="none">2</text><circle cx="456" cy="447" r="14" fill="#733c87" stroke="white" stroke-width="2"/><text x="456" y="453" font-size="17" fill="white" stroke="none">3</text></g>
+<use href="#palm" x="281" y="446"/><use href="#palm" x="324" y="450"/>
+<g stroke="#256343" stroke-width="5"><path d="M185 480Q217 424 265 468T365 451" stroke-dasharray="9 9" fill="none"/><circle cx="185" cy="480" r="14" fill="#256343" stroke="white" stroke-width="2"/><text x="185" y="486" font-size="17" fill="white" stroke="none">1</text><circle cx="265" cy="468" r="14" fill="#256343" stroke="white" stroke-width="2"/><text x="265" y="474" font-size="17" fill="white" stroke="none">2</text><circle cx="365" cy="451" r="14" fill="#256343" stroke="white" stroke-width="2"/><text x="365" y="457" font-size="17" fill="white" stroke="none">3</text></g>
+<path d="M241 514Q286 477 333 504T462 493Q508 552 393 550T241 514" fill="#96cdda"/>
+<path d="M424 517q-9-36-26-23m26 23q8-40 25-25m-25 25v-42" stroke="#fff" stroke-width="4" fill="none"/>
+<g stroke="#195e91" stroke-width="5"><path d="M256 526Q301 548 343 522T447 524" stroke-dasharray="9 9" fill="none"/><circle cx="256" cy="526" r="14" fill="#195e91" stroke="white" stroke-width="2"/><text x="256" y="532" font-size="17" fill="white" stroke="none">1</text><circle cx="343" cy="522" r="14" fill="#195e91" stroke="white" stroke-width="2"/><text x="343" y="528" font-size="17" fill="white" stroke="none">2</text><circle cx="447" cy="524" r="14" fill="#195e91" stroke="white" stroke-width="2"/><text x="447" y="530" font-size="17" fill="white" stroke="none">3</text></g>
+<text x="108" y="534" font-size="19">البحيرة</text>
+<path d="M422 605h72" stroke="#97432c" stroke-width="5" stroke-dasharray="8 6"/><text x="458" y="635" font-size="18">المربع</text><path d="M328 605h72" stroke="#256343" stroke-width="5" stroke-dasharray="8 6"/><text x="364" y="635" font-size="18">النبات</text><path d="M234 605h72" stroke="#195e91" stroke-width="5" stroke-dasharray="8 6"/><text x="270" y="635" font-size="18">البحيرة</text><path d="M140 605h72" stroke="#733c87" stroke-width="5" stroke-dasharray="8 6"/><text x="176" y="635" font-size="18">العائلة</text><path d="M46 605h72" stroke="#805609" stroke-width="5" stroke-dasharray="8 6"/><text x="82" y="635" font-size="18">أشيقر</text>
+<rect x="21" y="659" width="498" height="61" rx="18" fill="#fffdf7"/>
+<text x="270" y="684" font-size="18">الأرقام لترتيب الوقفات داخل كل مسار</text>
+<text x="270" y="708" font-size="17">تحقق من البوابة قبل طلب السيارة</text>
+</svg>

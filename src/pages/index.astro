@@ -52,7 +52,8 @@ const seasons=[['الشتاء · ديسمبر–فبراير','قارن حرار
      <p class="mt-1 text-sm text-[#0b201a]/70">{info.blurb}</p>
      <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{topicsByGroup(key).map((t) => (
        <li><a class="card block p-4 font-semibold text-[#0b201a] no-underline transition hover:bg-white" href={t.path}>{t.title}</a></li>
-     ))}</ul>
+     ))}
+     {key === 'itineraries' && <li><a class="card block p-4 font-semibold text-[#0b201a] no-underline transition hover:bg-white" href="/itineraries/al-malaz-map/">خريطة الملز وخمسة مسارات للزيارة</a></li>}</ul>
    </div>
  ))}</div></div></section>
  <section id="responsibility" class="section"><div class="shell rich-copy"><h2 class="section-title">الماء واحترام المكان وسلامة الزيارة</h2><p>ذكرت تغطية الافتتاح آباراً ومحطة تحلية ضمن تجهيز المشروع. لا نثبت من ذلك مصدر المياه أو نظام المعالجة اليوم، ولا نفترض أن مياه البحيرة صالحة للشرب أو السباحة. اتبع الحواجز واللوحات وتعليمات إدارة المنتزه.</p><ul><li>حافظ على المياه ولا تعبث بأنظمة الري أو النافورة.</li><li>اجمع النفايات واترك المسطحات والجلسات نظيفة.</li><li>احترم خصوصية العائلات واطلب إذناً قبل التصوير.</li><li>راقب الأطفال بالقرب من الماء والممرات ومناطق اللعب.</li><li>لا تُطعم الطيور أو الحيوانات؛ راقبها دون إزعاج.</li><li>خطط للحرارة والرياح، واتبع تنبيهات الجهات المختصة؛ توصيات الصفحة ليست إنذاراً رسمياً.</li><li>تحقق من قواعد الطعام والشواء والحيوانات قبل اصطحابها، ولا تفترض إذناً عاماً.</li></ul><p>هذه أفكار سلوك وزيارة، ولا تثبت اعتماد المنتزه ضمن مشروع آخر أو شهادة بيئية أو طبية.</p></div></section>
